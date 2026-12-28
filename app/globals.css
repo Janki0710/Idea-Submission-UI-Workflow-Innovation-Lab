@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "Albra Semi";
+  src: local("Albra Semi");
+  font-weight: 400;
+  font-style: normal;
+}
+
 :root {
   --lab-text: #173d57;
   --lab-on-primary: #ffffff;
@@ -39,7 +46,7 @@
   --font-weight-medium: 500;
   --font-weight-bold: 700;
   --font-body: "gotham", "Montserrat", "Helvetica Neue", Arial, sans-serif;
-  --font-display: "Albra", var(--font-albra), "Fraunces", serif;
+  --font-display: "Albra Semi", "Gloock", Georgia, serif;
 }
 
 .visually-hidden {
@@ -495,7 +502,8 @@ img {
   margin: 0;
   width: 442px;
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
+  font-synthesis: none;
   font-size: 40px;
   line-height: 1.35;
   letter-spacing: -0.005em;
@@ -791,8 +799,6 @@ img {
     width: 263px;
   }
 
-  /* Fraunces is wider than Albra, so the 234px Figma box wraps one line early.
-     242px keeps the same four-line wrap shown on the submit and submitted tablet footers. */
   .site-footer:not(.is-home) .footer-headline {
     width: 242px;
   }
@@ -1127,7 +1133,8 @@ img {
 .menu-explore a {
   color: var(--lab-on-primary);
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
+  font-synthesis: none;
   font-size: 28px;
   line-height: 1.2;
 }
@@ -1667,7 +1674,8 @@ img {
   max-width: 100%;
   color: var(--lab-text);
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
+  font-synthesis: none;
   font-size: 64px;
   line-height: 1.05;
 }
@@ -1897,7 +1905,8 @@ img {
   width: 1024px;
   max-width: 100%;
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
+  font-synthesis: none;
   font-size: 40px;
   line-height: 1.35;
   letter-spacing: -0.005em;
@@ -2213,7 +2222,8 @@ img {
 
 .step-title {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
+  font-synthesis: none;
   font-size: 28px;
   line-height: 1.2;
 }
@@ -2289,7 +2299,8 @@ img {
   margin: 0;
   color: var(--lab-text);
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
+  font-synthesis: none;
   font-size: 40px;
   line-height: 1.35;
   letter-spacing: -0.005em;
@@ -2666,7 +2677,8 @@ img {
 
 .get-started-title {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
+  font-synthesis: none;
   font-size: 40px;
   line-height: 1.35;
   letter-spacing: -0.005em;

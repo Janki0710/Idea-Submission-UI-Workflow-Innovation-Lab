@@ -8,7 +8,7 @@ Search is visual only. Clicking it opens a text field with an underline and a cl
 
 ## Fonts
 
-Body and UI text use `--font-body`: Gotham from Adobe Fonts, then Montserrat, Helvetica Neue, Arial, sans-serif. Montserrat is a CSS fallback only and is not loaded with `next/font`. Gotham weights are Book 400, Medium 500, and Bold 700. Headlines use `--font-display`: local Albra, then Fraunces.
+Body and UI text use `--font-body`: Gotham from Adobe Fonts, then Montserrat, Helvetica Neue, Arial, sans-serif. Montserrat is a CSS fallback only and is not loaded with `next/font`. Gotham weights are Book 400, Medium 500, and Bold 700. Headlines use `--font-display`: local Albra Semi, then Gloock from `next/font`, Georgia, serif. Display styles use weight 400 with `font-synthesis: none`.
 
 ## Hero copy
 
@@ -57,7 +57,7 @@ At 390 the footer copyright used `white-space: nowrap` and ran to 411px. The lin
 
 The desktop Lab sites row needs about 1174px. Below 1200px the two groups stack and wrap so the page does not overflow.
 
-The Who we are statement is 1024px wide on desktop so Fraunces keeps the Figma line breaks. The Figma measure is 960px in Albra.
+The Who we are statement is 1024px wide on desktop. The Figma measure is 960px in Albra.
 
 ## Announcement message
 

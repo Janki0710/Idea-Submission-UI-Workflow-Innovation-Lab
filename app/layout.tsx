@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
-import { Fraunces } from "next/font/google";
+import { Gloock } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import "./globals.css";
 
-const fraunces = Fraunces({
+const gloock = Gloock({
   subsets: ["latin"],
-  weight: ["600"],
-  variable: "--font-albra",
+  weight: "400",
+  variable: "--font-gloock",
   display: "swap",
+  adjustFontFallback: false,
 });
 
 export const metadata: Metadata = {
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={fraunces.variable}>
+    <html lang="en" className={gloock.variable}>
       <head>
         <link rel="preconnect" href="https://use.typekit.net" />
         <link rel="preconnect" href="https://p.typekit.net" />

@@ -75,5 +75,30 @@
         "href": "/submit"
       }
     ]
+  },
+  "howItWorks": {
+    "eyebrow": "HOW IT WORKS",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Share",
+        "body": "Tell us what you noticed at work, who it affects, and why it matters to care."
+      },
+      {
+        "number": "02",
+        "title": "Discover",
+        "body": "We learn from the clinicians and staff closest to the work, on the floor and in person."
+      },
+      {
+        "number": "03",
+        "title": "Design",
+        "body": "We prototype ideas you can hold, click or try, and refine them with you each round."
+      },
+      {
+        "number": "04",
+        "title": "Deliver",
+        "body": "We test with the people who will use it, then plan next steps together with your team."
+      }
+    ]
   }
 }

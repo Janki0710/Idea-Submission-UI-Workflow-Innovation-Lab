@@ -31,6 +31,10 @@ The desktop section frames cards at 318px so four columns fill the 1440 row. The
 
 At 1024 there is no Figma frame. Four cards cannot fit, so the layout uses two columns.
 
+## How it works
+
+`content.json` holds the eyebrow `HOW IT WORKS` and the four steps copied from Figma. The reusable `Steps` component renders the number, title, and body. Where we are is not built yet.
+
 ## Page width
 
 At 390 the footer copyright used `white-space: nowrap` and ran to 411px. The line now wraps, so the page width matches the viewport.
@@ -58,7 +62,7 @@ Privacy, Accessibility, Terms, and the social icons have no URL in Figma or `con
 
 ## Menu hash targets
 
-These menu links use the requested hrefs. About reaches `/#who-we-are`. Services reaches `/#what-we-offer`. Projects and How it works are not built yet:
+These menu links use the requested hrefs. About reaches `/#who-we-are`. Services reaches `/#what-we-offer`. How it works reaches `/#how-it-works`. Projects is not built yet:
 
 - Services → `/#what-we-offer`
 - Projects → `/#projects`

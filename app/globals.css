@@ -677,13 +677,13 @@ img {
   gap: 20px;
 }
 
-.tile-row {
+.site-footer .tile-row {
   display: flex;
   gap: 20px;
   width: 100%;
 }
 
-.footer-tile {
+.site-footer .footer-tile {
   position: relative;
   flex: 1 1 0;
   width: auto;
@@ -698,19 +698,19 @@ img {
   text-align: left;
 }
 
-.footer-tile.submit {
+.site-footer .footer-tile--submit {
   background: var(--mark-clinical-core-blue);
 }
 
-.footer-tile.services {
+.site-footer .footer-tile--offer {
   background: var(--mark-innovation-pulse-blue);
 }
 
-.footer-tile.projects {
+.site-footer .footer-tile--work {
   background: var(--mark-care-flow-teal);
 }
 
-.footer-tile span {
+.site-footer .footer-tile span {
   color: var(--lab-on-accent-flow);
   font-family: var(--font-body);
   font-weight: 500;
@@ -719,32 +719,32 @@ img {
   white-space: nowrap;
 }
 
-.tile-icon {
+.site-footer .tile-icon {
   position: absolute;
 }
 
-.tile-icon.submit-icon {
+.site-footer .tile-icon.submit-icon {
   right: 10.33px;
   top: 10px;
   width: 68px;
   height: 68px;
 }
 
-.tile-icon.prototype-icon {
+.site-footer .tile-icon.prototype-icon {
   right: 11.33px;
   top: 11px;
   width: 58px;
   height: 58px;
 }
 
-.tile-icon.research-icon {
+.site-footer .tile-icon.research-icon {
   right: 11.33px;
   top: 11px;
   width: 60px;
   height: 60px;
 }
 
-.tile-icon-sm {
+.site-footer .tile-icon-sm {
   display: none;
 }
 
@@ -893,47 +893,47 @@ img {
     gap: 56px;
   }
 
-  .tile-row {
+  .site-footer .tile-row {
     gap: 8px;
     width: 100%;
   }
 
-  .footer-tile {
+  .site-footer .footer-tile {
     flex: 1 1 0;
     width: auto;
     height: 110px;
     padding: 12px;
   }
 
-  .footer-tile span {
+  .site-footer .footer-tile span {
     font-size: 12px;
     line-height: 16px;
     letter-spacing: 0.02em;
   }
 
-  .tile-icon-lg {
+  .site-footer .tile-icon-lg {
     display: none;
   }
 
-  .tile-icon-sm {
+  .site-footer .tile-icon-sm {
     display: block;
   }
 
-  .tile-icon.submit-icon {
+  .site-footer .tile-icon.submit-icon {
     right: 8.33px;
     top: 9px;
     width: 42px;
     height: 42px;
   }
 
-  .tile-icon.prototype-icon {
+  .site-footer .tile-icon.prototype-icon {
     right: 9.33px;
     top: 9px;
     width: 36px;
     height: 36px;
   }
 
-  .tile-icon.research-icon {
+  .site-footer .tile-icon.research-icon {
     right: 9.33px;
     top: 9px;
     width: 37px;
@@ -1058,7 +1058,7 @@ img {
     letter-spacing: 0;
   }
 
-  .footer-tile {
+  .site-footer .footer-tile {
     min-height: 110px;
     height: auto;
     padding: 12px;
@@ -1066,13 +1066,7 @@ img {
     overflow: hidden;
   }
 
-  .footer-tile.projects {
-    flex: 1 1 0;
-    padding: 12px;
-    gap: 0;
-  }
-
-  .footer-tile span {
+  .site-footer .footer-tile span {
     white-space: normal;
     display: -webkit-box;
     -webkit-line-clamp: 2;

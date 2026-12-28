@@ -9,6 +9,8 @@ function Marker({ kind, size }: { kind: string; size: "list" | "map" | "legend" 
 
 export function WhereWeAre() {
   const copy = content.whereWeAre;
+  const [titleStart, ...titleRest] = copy.title.split(" ");
+  const titleEnd = titleRest.pop() ?? "";
 
   return (
     <section className="where-we-are" id="where-we-are" aria-labelledby="where-we-are-heading">
@@ -20,9 +22,9 @@ export function WhereWeAre() {
       <div className="where-we-are-body">
         <div className="where-we-are-vision">
           <h3 className="where-we-are-title">
-            Our
-            <br className="where-we-are-title-break" /> Five Year
-            <br className="where-we-are-title-break" /> Vision
+            {titleStart}
+            <br className="where-we-are-title-break" /> {titleRest.join(" ")}
+            <br className="where-we-are-title-break" /> {titleEnd}
           </h3>
           <p className="where-we-are-copy">{copy.body}</p>
           {copy.groups.map((group) => (

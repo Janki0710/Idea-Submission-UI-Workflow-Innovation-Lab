@@ -13,7 +13,7 @@ const SOCIAL = [
 
 const TILES = [
   {
-    className: "submit",
+    modifier: "footer-tile--submit",
     href: "/submit",
     label: "Submit an idea",
     iconLg: "/assets/icon-submit-idea.svg",
@@ -23,7 +23,7 @@ const TILES = [
     sm: 42,
   },
   {
-    className: "services",
+    modifier: "footer-tile--offer",
     href: "/#what-we-offer",
     label: "Services",
     iconLg: "/assets/icon-prototype.svg",
@@ -33,7 +33,7 @@ const TILES = [
     sm: 36,
   },
   {
-    className: "projects",
+    modifier: "footer-tile--work",
     href: "/#projects",
     label: "Projects",
     iconLg: "/assets/icon-research.svg",
@@ -144,7 +144,7 @@ export function Footer() {
             <p className="footer-label">Start here</p>
             <div className="tile-row">
               {TILES.map((tile) => (
-                <a className={`footer-tile ${tile.className}`} href={tile.href} key={tile.label}>
+                <a className={`footer-tile ${tile.modifier}`} href={tile.href} key={tile.label}>
                   <img className={`tile-icon tile-icon-lg ${tile.iconClass}`} src={tile.iconLg} width={tile.lg} height={tile.lg} alt="" />
                   <img className={`tile-icon tile-icon-sm ${tile.iconClass}`} src={tile.iconSm} width={tile.sm} height={tile.sm} alt="" />
                   <span>{tile.label}</span>

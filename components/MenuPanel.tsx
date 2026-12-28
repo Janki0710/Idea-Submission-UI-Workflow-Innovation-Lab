@@ -22,6 +22,7 @@ type MenuPanelProps = {
 export function MenuPanel({ open, onClose }: MenuPanelProps) {
   const panelRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
+  const pendingHashRef = useRef<string | null>(null);
   const [mounted, setMounted] = useState(false);
   const [visible, setVisible] = useState(false);
   const [present, setPresent] = useState(false);
@@ -105,6 +106,13 @@ export function MenuPanel({ open, onClose }: MenuPanelProps) {
       document.body.style.width = previous.bodyWidth;
       shell?.removeAttribute("inert");
       document.removeEventListener("keydown", onKeyDown);
+      const hash = pendingHashRef.current;
+      pendingHashRef.current = null;
+      const target = hash ? document.getElementById(hash) : null;
+      if (target) {
+        target.scrollIntoView();
+        return;
+      }
       window.scrollTo(0, scrollY);
     };
   }, [open, present, onClose]);
@@ -119,7 +127,10 @@ export function MenuPanel({ open, onClose }: MenuPanelProps) {
     // TODO(design): Search is visual only. Enter does nothing and results are not designed.
   }
 
-  function onNavigate() {
+  function onNavigate(event: { currentTarget: HTMLAnchorElement }) {
+    const href = event.currentTarget.getAttribute("href") ?? "";
+    const hashIndex = href.indexOf("#");
+    pendingHashRef.current = hashIndex >= 0 ? href.slice(hashIndex + 1) : null;
     onClose();
   }
 

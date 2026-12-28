@@ -37,7 +37,11 @@ At 1024 there is no Figma frame. Four cards cannot fit, so the layout uses two c
 
 ## Where we are
 
-`content.json` holds the Where we are copy, including the map alt text. The region map is `public/images/region-map.svg`. Place names, the legend, and `Locations are approximate.` are HTML. Markers use the Lab sites filled and ring styles.
+`content.json` holds the Where we are copy, including the map alt text. The region map is `public/images/region-map.svg`. Place names, the legend, and `Locations are approximate.` are HTML. Markers use the Lab sites filled and ring styles. The map has square edges and no frame.
+
+## Projects
+
+`content.json` holds the eyebrow `PROJECTS`, the `See all projects` link, and the four project cards copied from Figma. Both links use `href="#"` because Figma gives no URL. Photo exports are listed in `EXPORT_LIST.md`. Get started is not built yet.
 
 ## Page width
 
@@ -66,7 +70,7 @@ Privacy, Accessibility, Terms, and the social icons have no URL in Figma or `con
 
 ## Menu hash targets
 
-These menu links use the requested hrefs. About reaches `/#who-we-are`. Services reaches `/#what-we-offer`. How it works reaches `/#how-it-works`. Projects is not built yet:
+These menu links use the requested hrefs. About reaches `/#who-we-are`. Services reaches `/#what-we-offer`. How it works reaches `/#how-it-works`. Projects reaches `/#projects`:
 
 - Services → `/#what-we-offer`
 - Projects → `/#projects`

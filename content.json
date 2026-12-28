@@ -148,5 +148,40 @@
       { "marker": "learning", "label": "Learning center" }
     ],
     "note": "Locations are approximate."
+  },
+  "projects": {
+    "eyebrow": "PROJECTS",
+    "seeAll": "See all projects",
+    "readCaseStudy": "Read the case study",
+    "cards": [
+      {
+        "title": "Mobility equipment redesign",
+        "body": "Redesign of everyday mobility equipment, shaped with occupational therapy staff at Clifton Springs Hospital.",
+        "tags": ["Research", "Prototype"],
+        "image": "/images/project-mobility.png",
+        "alt": "A clinician adjusting a wheelchair footrest. AI generated image."
+      },
+      {
+        "title": "Clinical training model",
+        "body": "Reusable, low cost model design that helps clinicians, residents and college students practice a common procedure.",
+        "tags": ["Prototype", "User Testing"],
+        "image": "/images/project-training.png",
+        "alt": "Gloved hands practicing on a suture training pad. AI generated image."
+      },
+      {
+        "title": "Bedside device redesign",
+        "body": "Small device redesign that makes a routine bedside task simpler and safer for patients and staff.",
+        "tags": ["Research", "Prototype"],
+        "image": "/images/project-bedside.png",
+        "alt": "A hand holding a small white device part beside prototype pieces. AI generated image."
+      },
+      {
+        "title": "Hospital wayfinding",
+        "body": "Helping patients and visitors find their way through a hospital department, shaped with input from volunteers and staff.",
+        "tags": ["Research", "User Testing"],
+        "image": "/images/project-wayfinding.png",
+        "alt": "Two people walking a hospital corridor with a blue wayfinding line. AI generated image."
+      }
+    ]
   }
 }

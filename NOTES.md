@@ -85,3 +85,7 @@ These menu links use the requested hrefs. About reaches `/#who-we-are`. Services
 - How it works → `/#how-it-works`
 - About → `/#who-we-are`
 - Explore our methodology → `/#how-it-works`
+
+## Submit an idea
+
+`/submit` has the layout and form UI. Copy comes from `content.json`. The fields carry `required`, but there is no validation, submit handling, or navigation to `/submitted` yet. Submit idea is a plain button.

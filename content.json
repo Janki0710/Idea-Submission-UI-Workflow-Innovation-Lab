@@ -189,5 +189,29 @@
     "title": "Have an Idea? Tell Us.",
     "body": "Share a problem you see at work. We will help you test it.",
     "button": "Submit an idea"
+  },
+  "submit": {
+    "eyebrow": "Submit an idea",
+    "title": "Share an Idea You Noticed at Work.",
+    "body": "Describe it in your own words. You do not need a solution or technical skills. The Lab team reads every idea.",
+    "nextLabel": "What happens next",
+    "progress": [
+      { "label": "Submitted", "status": "done" },
+      { "label": "In review", "status": "current" },
+      { "label": "Next steps", "status": "next" }
+    ],
+    "fields": {
+      "name": { "label": "Your name", "placeholder": "First and last name" },
+      "department": { "label": "Department or team", "placeholder": "Where you work" },
+      "email": { "label": "Work email", "placeholder": "name@example.org" },
+      "problem": {
+        "label": "Describe the problem",
+        "placeholder": "What happens, where, and who it affects?",
+        "helper": "A few sentences is enough."
+      }
+    },
+    "helpLabel": "What kind of help would be useful?",
+    "helpTags": ["Research", "Prototype", "3D printing", "User testing", "Workshop", "Not sure yet"],
+    "button": "Submit idea"
   }
 }

@@ -37,6 +37,10 @@
   --rrh-ref-neutral-92: #e8e8eb;
   --rrh-ref-neutral-87: #d9dadd;
   --rrh-ref-neutral-60: #8f9194;
+  --rrh-ref-neutral-80: #c6c6c9;
+  --rrh-ref-neutral-40: #5d5e61;
+  --md-sys-shape-corner-small: 8px;
+  --status-danger: #ba1a1a;
   --lab-fade: var(--lab-surface);
   --lab-fade-strong: color-mix(in srgb, var(--lab-surface) 90%, transparent);
   --lab-fade-clear: color-mix(in srgb, var(--lab-surface) 0%, transparent);
@@ -2735,3 +2739,310 @@ img {
   }
 }
 
+
+.submit-page {
+  display: flex;
+  align-items: flex-start;
+  gap: 96px;
+  padding: 96px 48px 144px;
+  background: var(--lab-surface);
+}
+
+.submit-intro {
+  display: flex;
+  flex: 0 1 560px;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.submit-rule {
+  padding-top: 12px;
+  border-top: 1px solid var(--lab-text);
+}
+
+.submit-eyebrow {
+  margin: 0;
+  color: var(--lab-text);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.02em;
+}
+
+.submit-title {
+  margin: 0;
+  color: var(--lab-text);
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: 48px;
+  line-height: 1.1;
+  letter-spacing: -0.005em;
+}
+
+.submit-body {
+  max-width: 520px;
+  margin: 0;
+  color: var(--lab-text);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.progress-steps {
+  --progress-gap: 8px;
+  display: flex;
+  align-items: center;
+  gap: var(--progress-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.progress-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  color: var(--lab-text);
+}
+
+.progress-step img {
+  flex: 0 0 auto;
+}
+
+.progress-step-label {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.progress-step-next {
+  flex: 0 0 auto;
+  color: var(--rrh-ref-neutral-60);
+}
+
+.progress-step-connector {
+  flex: 0 1 auto;
+  width: 48px;
+  min-width: 8px;
+  height: 1.5px;
+  margin-left: calc(var(--progress-gap) - 8px);
+  background: var(--rrh-ref-neutral-80);
+}
+
+.progress-step-done .progress-step-connector {
+  background: var(--lab-primary);
+}
+
+.submit-form {
+  display: flex;
+  flex: 1 1 688px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  min-width: 0;
+  margin: 0;
+  padding: 56px 48px 48px;
+  border: 1.5px solid var(--lab-text);
+  border-radius: 16px 140px 16px 16px;
+  background: var(--lab-surface);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.field-label {
+  margin: 0;
+  color: var(--lab-text);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.field-control {
+  width: 100%;
+  margin: 0;
+  padding: calc(var(--rrh-space-md) - 1px) var(--rrh-space-lg);
+  border: 1px solid var(--rrh-ref-neutral-80);
+  border-radius: var(--md-sys-shape-corner-small);
+  background: var(--lab-surface);
+  color: var(--lab-text);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  outline: none;
+}
+
+.field-control::placeholder {
+  color: var(--rrh-ref-neutral-60);
+  opacity: 1;
+}
+
+.field-input {
+  height: 48px;
+}
+
+.field-textarea {
+  display: block;
+  height: 144px;
+  padding-top: var(--rrh-space-md);
+  padding-bottom: var(--rrh-space-md);
+  resize: vertical;
+}
+
+.field-control:hover:not(:disabled):not(:focus) {
+  border-color: var(--rrh-ref-neutral-60);
+}
+
+.field-control:focus {
+  border-color: var(--lab-primary);
+  box-shadow: inset 0 0 0 1px var(--lab-primary);
+}
+
+.field-helper {
+  margin: 0;
+  color: var(--rrh-ref-neutral-40);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.field.is-error .field-control,
+.field.is-error .field-control:hover:not(:disabled):not(:focus) {
+  border-color: var(--status-danger);
+  box-shadow: inset 0 0 0 1px var(--status-danger);
+}
+
+.field.is-error .field-helper {
+  color: var(--status-danger);
+}
+
+.field-control:disabled {
+  border-color: var(--rrh-ref-neutral-87);
+  background: var(--rrh-ref-neutral-92);
+  color: var(--rrh-ref-neutral-60);
+  cursor: default;
+}
+
+.submit-help {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.submit-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  margin: 0;
+  padding: var(--rrh-space-xs) var(--rrh-space-md);
+  border: 0;
+  border-radius: var(--md-sys-shape-corner-full);
+  background: var(--rrh-ref-neutral-95);
+  color: var(--lab-text);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tag:hover {
+  background: var(--action-primary-soft);
+}
+
+.tag[aria-pressed="true"] {
+  background: var(--action-primary);
+  color: var(--lab-on-primary);
+}
+
+.tag:focus-visible {
+  outline: 2px solid var(--lab-text);
+  outline-offset: 2px;
+}
+
+.tag:disabled {
+  background: var(--rrh-ref-neutral-92);
+  color: var(--rrh-ref-neutral-60);
+  cursor: default;
+}
+
+@media (max-width: 1279px) and (min-width: 1024px) {
+  .submit-page {
+    gap: 48px;
+  }
+
+  .submit-form {
+    padding: 48px 32px 40px;
+    border-top-right-radius: 96px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .submit-page {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 48px;
+  }
+
+  .submit-intro,
+  .submit-form {
+    flex: 0 0 auto;
+  }
+
+  .submit-body {
+    max-width: none;
+  }
+}
+
+@media (max-width: 834px) {
+  .submit-page {
+    padding: 64px 40px 112px;
+  }
+}
+
+@media (max-width: 599px) {
+  .submit-page {
+    gap: 40px;
+    padding: 48px 20px 80px;
+  }
+
+  .submit-title {
+    font-size: 40px;
+    line-height: 1.35;
+  }
+
+  .progress-steps {
+    --progress-gap: 4px;
+  }
+
+  .submit-form {
+    padding: 40px 20px 32px;
+    border-top-right-radius: 56px;
+  }
+}
+
+@media (max-width: 359px) {
+  .progress-steps {
+    flex-wrap: wrap;
+  }
+}

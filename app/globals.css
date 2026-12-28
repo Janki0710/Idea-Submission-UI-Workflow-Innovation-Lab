@@ -34,6 +34,12 @@
   --lab-fade-strong: color-mix(in srgb, var(--lab-surface) 90%, transparent);
   --lab-fade-clear: color-mix(in srgb, var(--lab-surface) 0%, transparent);
   --lab-text-muted: color-mix(in srgb, var(--lab-text) 70%, transparent);
+  /* Gotham: Book 400, Medium 500, Bold 700. Medium stays 500 even if the kit lacks it. */
+  --font-weight-book: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-body: "gotham", "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Albra", var(--font-albra), "Fraunces", serif;
 }
 
 .visually-hidden {
@@ -58,7 +64,7 @@ body {
   padding: 0;
   background: var(--lab-surface);
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
 }
 
 a {
@@ -176,7 +182,7 @@ img {
 .announcement-item p {
   margin: 0;
   color: var(--lab-on-primary);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -226,7 +232,7 @@ img {
 .site-name {
   padding-bottom: 12px;
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 16px;
   line-height: 24px;
@@ -281,7 +287,7 @@ img {
 }
 
 .search span {
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 16px;
   line-height: 24px;
@@ -313,7 +319,7 @@ img {
   outline: none;
   background: transparent;
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 16px;
   line-height: 24px;
@@ -366,7 +372,7 @@ img {
   border: 0;
   background: transparent;
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -398,7 +404,7 @@ img {
   border-radius: var(--md-sys-shape-corner-full);
   background: var(--action-primary);
   color: var(--lab-on-primary);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -488,7 +494,7 @@ img {
 .footer-headline {
   margin: 0;
   width: 442px;
-  font-family: var(--font-albra);
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 40px;
   line-height: 1.35;
@@ -504,7 +510,7 @@ img {
 .footer-kicker,
 .footer-label {
   margin: 0;
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 12px;
   line-height: 16px;
@@ -537,7 +543,7 @@ img {
   border: 0;
   background: transparent;
   color: var(--lab-on-primary);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -579,7 +585,7 @@ img {
 
 .newsletter-label {
   margin: 0;
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -599,7 +605,7 @@ img {
   background: transparent;
   color: var(--lab-on-primary);
   padding: 0 16px;
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 16px;
   line-height: 24px;
@@ -663,7 +669,7 @@ img {
 
 .footer-tile span {
   color: var(--lab-on-accent-flow);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -713,7 +719,7 @@ img {
   background: transparent;
   padding: 0;
   color: var(--lab-on-primary);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -738,7 +744,7 @@ img {
   align-items: flex-start;
   padding: 120px 30px 30px;
   color: var(--lab-on-primary);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 13px;
   line-height: 18px;
@@ -1013,7 +1019,7 @@ img {
   .footer-bottom,
   .footer-bottom p,
   .legal a {
-    font-family: var(--font-gotham);
+    font-family: var(--font-body);
     font-weight: 400;
     font-size: 13px;
     line-height: 18px;
@@ -1098,7 +1104,7 @@ img {
 .menu-label {
   margin: 0;
   color: var(--lab-on-primary);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 12px;
   line-height: 16px;
@@ -1120,7 +1126,7 @@ img {
 
 .menu-explore a {
   color: var(--lab-on-primary);
-  font-family: var(--font-albra);
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 28px;
   line-height: 1.2;
@@ -1142,7 +1148,7 @@ img {
 .menu-started-copy {
   margin: 0;
   color: var(--lab-on-primary);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 18px;
   line-height: 28px;
@@ -1165,7 +1171,7 @@ img {
   display: flex;
   gap: 40px;
   color: var(--lab-on-primary);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -1207,7 +1213,7 @@ img {
   margin: 0;
   width: 360px;
   color: var(--lab-on-primary);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 16px;
   line-height: 24px;
@@ -1225,7 +1231,7 @@ img {
   align-items: center;
   gap: var(--rrh-space-xs);
   padding: 4px 0 4px;
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -1285,7 +1291,7 @@ img {
 
   .menu-search span,
   .menu-search-field {
-    font-family: var(--font-gotham);
+    font-family: var(--font-body);
     font-weight: 400;
     font-size: 16px;
     line-height: 24px;
@@ -1423,7 +1429,7 @@ img {
   padding: 0 var(--rrh-space-xl);
   border: 0;
   border-radius: var(--md-sys-shape-corner-full);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -1527,7 +1533,7 @@ img {
   gap: var(--rrh-space-xs);
   padding: 4px 0;
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -1660,7 +1666,7 @@ img {
   width: 720px;
   max-width: 100%;
   color: var(--lab-text);
-  font-family: var(--font-albra);
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 64px;
   line-height: 1.05;
@@ -1676,7 +1682,7 @@ img {
   width: 511px;
   max-width: 100%;
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 18px;
   line-height: 28px;
@@ -1833,7 +1839,7 @@ img {
 .lab-sites-label {
   margin: 0;
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 12px;
   line-height: 16px;
@@ -1847,7 +1853,7 @@ img {
   gap: 8px;
   margin: 0;
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -1875,7 +1881,7 @@ img {
 
 .who-we-are-eyebrow {
   margin: 0;
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 12px;
   line-height: 16px;
@@ -1890,7 +1896,7 @@ img {
   margin: 0;
   width: 1024px;
   max-width: 100%;
-  font-family: var(--font-albra);
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 40px;
   line-height: 1.35;
@@ -1989,7 +1995,7 @@ img {
 .what-we-offer-eyebrow {
   margin: 0;
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 12px;
   line-height: 16px;
@@ -2057,7 +2063,7 @@ img {
 
 .capability-card-title {
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 20px;
   line-height: 28px;
@@ -2065,7 +2071,7 @@ img {
 
 .capability-card-body {
   color: var(--md-sys-color-on-surface-variant);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 16px;
   line-height: 24px;
@@ -2167,7 +2173,7 @@ img {
 .how-it-works-eyebrow {
   margin: 0;
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 12px;
   line-height: 16px;
@@ -2199,21 +2205,21 @@ img {
 }
 
 .step-number {
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 20px;
   line-height: 28px;
 }
 
 .step-title {
-  font-family: var(--font-albra);
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 28px;
   line-height: 1.2;
 }
 
 .step-body {
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 16px;
   line-height: 24px;
@@ -2257,7 +2263,7 @@ img {
 .where-we-are-eyebrow {
   margin: 0;
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 12px;
   line-height: 16px;
@@ -2282,7 +2288,7 @@ img {
 .where-we-are-title {
   margin: 0;
   color: var(--lab-text);
-  font-family: var(--font-albra);
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 40px;
   line-height: 1.35;
@@ -2297,7 +2303,7 @@ img {
 .where-we-are-place {
   margin: 0;
   color: var(--md-sys-color-on-surface-variant);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
 }
 
@@ -2325,7 +2331,7 @@ img {
   gap: 10px;
   margin: 0;
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -2414,7 +2420,7 @@ img {
   top: 18px;
   margin: 0;
   color: var(--md-sys-color-on-surface-variant);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 13px;
   line-height: 18px;
@@ -2423,7 +2429,7 @@ img {
 
 .region-map-label {
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 14px;
   line-height: 20px;
@@ -2444,7 +2450,7 @@ img {
   gap: 8px;
   margin: 0;
   color: var(--md-sys-color-on-surface-variant);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 13px;
   line-height: 18px;
@@ -2491,7 +2497,7 @@ img {
 .projects-eyebrow {
   margin: 0;
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 12px;
   line-height: 16px;
@@ -2531,7 +2537,7 @@ img {
   border-radius: var(--md-sys-shape-corner-full);
   background: var(--rrh-ref-neutral-95);
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 12px;
   line-height: 16px;
@@ -2546,7 +2552,7 @@ img {
 
 .project-card-title {
   color: var(--lab-text);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 20px;
   line-height: 28px;
@@ -2554,7 +2560,7 @@ img {
 
 .project-card-body {
   color: var(--md-sys-color-on-surface-variant);
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 13px;
   line-height: 18px;
@@ -2651,7 +2657,7 @@ img {
 }
 
 .get-started-eyebrow {
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 500;
   font-size: 12px;
   line-height: 16px;
@@ -2659,7 +2665,7 @@ img {
 }
 
 .get-started-title {
-  font-family: var(--font-albra);
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 40px;
   line-height: 1.35;
@@ -2667,7 +2673,7 @@ img {
 }
 
 .get-started-body {
-  font-family: var(--font-gotham);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 18px;
   line-height: 28px;

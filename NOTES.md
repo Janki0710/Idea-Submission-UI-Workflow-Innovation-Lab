@@ -6,6 +6,10 @@ Search is visual only. Clicking it opens a text field with an underline and a cl
 
 `TODO(design)`: the open search field on the menu is not a separate Figma frame. Desktop search stays in the header. On tablet and phone, search sits at the top of the menu panel.
 
+## Fonts
+
+Body and UI text use `--font-body`: Gotham from Adobe Fonts, then Montserrat, Helvetica Neue, Arial, sans-serif. Montserrat is a CSS fallback only and is not loaded with `next/font`. Gotham weights are Book 400, Medium 500, and Bold 700. Headlines use `--font-display`: local Albra, then Fraunces.
+
 ## Hero copy
 
 `content.json` was missing. It now holds the Hero title and body copied from Figma:

@@ -12,5 +12,68 @@
   "whoWeAre": {
     "eyebrow": "WHO WE ARE?",
     "statement": "Empathy, intention and curiosity guide how we work.\nWe design alongside the people who give care, and test every idea with them."
+  },
+  "whatWeOffer": {
+    "eyebrow": "WHAT WE OFFER",
+    "allServices": "All services",
+    "cards": [
+      {
+        "title": "Idea",
+        "body": "Every idea starts with something you notice at work. Bring it to the Innovation Lab.",
+        "icon": "/icons/idea.svg",
+        "iconWidth": 77.9013,
+        "iconHeight": 123.682
+      },
+      {
+        "title": "Research",
+        "body": "Designing workflows and interfaces that clinicians, patients, and staff can trust.",
+        "icon": "/icons/research.svg",
+        "iconWidth": 150,
+        "iconHeight": 150
+      },
+      {
+        "title": "Prototype",
+        "body": "We turn your idea into something you can hold, click or try for yourself.",
+        "icon": "/icons/prototype.svg",
+        "iconWidth": 150,
+        "iconHeight": 150
+      },
+      {
+        "title": "3D Printing",
+        "body": "Custom parts and training models, printed in house so we can change them fast.",
+        "icon": "/icons/3d-print.svg",
+        "iconWidth": 150,
+        "iconHeight": 150
+      },
+      {
+        "title": "User Testing",
+        "body": "We test each idea with the clinicians and staff who will use it every day.",
+        "icon": "/icons/user-testing.svg",
+        "iconWidth": 150,
+        "iconHeight": 150
+      },
+      {
+        "title": "Collaborate",
+        "body": "Work with designers, engineers and clinical partners to shape and refine your idea.",
+        "icon": "/icons/collaborate.svg",
+        "iconWidth": 150,
+        "iconHeight": 150
+      },
+      {
+        "title": "Workshop",
+        "body": "Hands on sessions that teach your team this way of working, step by step.",
+        "icon": "/icons/workshop.svg",
+        "iconWidth": 150,
+        "iconHeight": 150
+      },
+      {
+        "title": "Submit an idea",
+        "body": "Fill out a short form to get started. Someone from the Lab will follow up.",
+        "icon": "/icons/submit-idea.svg",
+        "iconWidth": 150,
+        "iconHeight": 150,
+        "href": "/submit"
+      }
+    ]
   }
 }

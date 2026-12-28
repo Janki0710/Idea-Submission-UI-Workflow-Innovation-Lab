@@ -23,6 +23,14 @@ On the home page the hero starts directly under the announcement bar, and the he
 
 `content.json` holds the eyebrow `WHO WE ARE?` and the statement with the Figma line break after `work.`
 
+## What we offer
+
+`content.json` holds the eyebrow `WHAT WE OFFER`, the `All services` link, and the eight capability cards copied from Figma. `All services` uses `href="#"` because Figma gives no URL. Only the Submit an idea card links to `/submit`.
+
+The desktop section frames cards at 318px so four columns fill the 1440 row. The card component default is 280px. Desktop and tablet gaps are 24px, matching those frames. The phone gap is 16px.
+
+At 1024 there is no Figma frame. Four cards cannot fit, so the layout uses two columns.
+
 ## Page width
 
 At 390 the footer copyright used `white-space: nowrap` and ran to 411px. The line now wraps, so the page width matches the viewport.
@@ -50,7 +58,7 @@ Privacy, Accessibility, Terms, and the social icons have no URL in Figma or `con
 
 ## Menu hash targets
 
-These menu links use the requested hrefs. About reaches `/#who-we-are`. The other hash targets are not built yet:
+These menu links use the requested hrefs. About reaches `/#who-we-are`. Services reaches `/#what-we-offer`. Projects and How it works are not built yet:
 
 - Services → `/#what-we-offer`
 - Projects → `/#projects`

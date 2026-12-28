@@ -1,5 +1,6 @@
 import { Hero } from "@/components/Hero";
 import { LabSites } from "@/components/LabSites";
+import { WhatWeOffer } from "@/components/WhatWeOffer";
 import { WhoWeAre } from "@/components/WhoWeAre";
 
 export default function HomePage() {
@@ -8,6 +9,7 @@ export default function HomePage() {
       <Hero />
       <LabSites />
       <WhoWeAre />
+      <WhatWeOffer />
     </main>
   );
 }

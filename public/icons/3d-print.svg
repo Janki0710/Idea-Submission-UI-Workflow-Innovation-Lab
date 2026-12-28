@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Artwork">
+<path id="Arch" d="M25 131.25V62.5C25 49.2392 30.2678 36.5215 39.6447 27.1447C49.0215 17.7678 61.7392 12.5 75 12.5C88.2608 12.5 100.979 17.7678 110.355 27.1447C119.732 36.5215 125 49.2392 125 62.5V131.25" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#173D57"/>
+<path id="Base" d="M18.75 131.25H131.25" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#173D57"/>
+<path id="Nozzle body" d="M56.25 37.5H93.75V64.375H56.25V37.5Z" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#173D57"/>
+<path id="Nozzle tip" d="M56.25 64.375L75 80.625L93.75 64.375" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#173D57"/>
+<rect id="Print bed" x="39.375" y="93.75" width="71.25" height="13.125" rx="1.6" stroke-width="4" stroke-linejoin="round" stroke="#173D57"/>
+</g>
+</svg>

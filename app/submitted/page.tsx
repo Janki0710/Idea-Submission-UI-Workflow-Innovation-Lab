@@ -8,7 +8,7 @@ export default function SubmittedPage() {
   const { title, body, button, backHome } = content.submitted;
 
   return (
-    <main className="submitted-page">
+    <main id="content" className="submitted-page" tabIndex={-1}>
       <FocusOnLoadHeading className="submitted-title">{title}</FocusOnLoadHeading>
       <p className="submitted-body">{body}</p>
       <hr className="submitted-divider" />

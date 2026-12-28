@@ -145,7 +145,7 @@ export function MenuPanel({ open, onClose }: MenuPanelProps) {
       aria-label="Menu"
     >
       <div className="menu-canvas">
-        <Link className="menu-logo" href="/" aria-label="Innovation Lab" onClick={onNavigate}>
+        <Link className="menu-logo" href="/" aria-label="Innovation Lab home" onClick={onNavigate}>
           <img className="logo-mark-desktop" src="/assets/logo-mark.svg" width={48.199} height={45} alt="" />
           <img className="logo-mark-phone" src="/assets/logo-mark-phone.svg" width={34.275} height={32} alt="" />
         </Link>

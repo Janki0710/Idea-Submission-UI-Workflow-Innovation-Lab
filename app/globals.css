@@ -102,6 +102,38 @@ img {
   flex-direction: column;
 }
 
+.skip-link {
+  position: fixed;
+  top: var(--rrh-space-lg);
+  left: var(--rrh-space-lg);
+  z-index: 50;
+  padding: var(--rrh-space-md) var(--rrh-space-lg);
+  border-radius: var(--md-sys-shape-corner-small);
+  background: var(--lab-surface);
+  color: var(--lab-text);
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-medium);
+  font-size: 14px;
+  line-height: 20px;
+  outline: 2px solid var(--lab-primary);
+  outline-offset: 2px;
+}
+
+.skip-link:not(:focus) {
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  outline: none;
+}
+
+#content:focus {
+  outline: none;
+}
+
 .site-header {
   position: relative;
   width: 100%;
@@ -3125,6 +3157,7 @@ img {
 
 .submitted-body {
   width: 100%;
+  max-width: 640px;
   margin: 0;
   color: var(--lab-text);
   font-family: var(--font-body);
@@ -3155,6 +3188,10 @@ img {
 
   .submitted-title {
     width: 100%;
+  }
+
+  .submitted-body {
+    max-width: 100%;
   }
 
   .submitted-page .steps {

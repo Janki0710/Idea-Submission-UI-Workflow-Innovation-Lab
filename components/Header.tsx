@@ -23,7 +23,6 @@ export function Header() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [caretOn, setCaretOn] = useState(true);
-  const logoHref = pathname === "/" ? undefined : "/";
   const announcementRef = useRef<HTMLDivElement>(null);
   const announcementGroupRef = useRef<HTMLDivElement>(null);
   const [announcementCopies, setAnnouncementCopies] = useState(MIN_ANNOUNCEMENT_COPIES);
@@ -82,13 +81,6 @@ export function Header() {
     // TODO(design): Search is visual only. Enter does nothing and results are not designed.
   }
 
-  const logo = (
-    <>
-      <img className="logo-mark-desktop" src="/assets/logo-mark.svg" width={48.199} height={45} alt="" />
-      <img className="logo-mark-phone" src="/assets/logo-mark-phone.svg" width={34.275} height={32} alt="" />
-    </>
-  );
-
   return (
     <header className={pathname === "/" ? "site-header is-home" : "site-header is-inner"}>
       <div
@@ -123,13 +115,10 @@ export function Header() {
         </div>
       </div>
       <div className="header-main">
-        {logoHref ? (
-          <Link className="logo-block" href={logoHref} aria-label="Innovation Lab">
-            {logo}
-          </Link>
-        ) : (
-          <div className="logo-block">{logo}</div>
-        )}
+        <Link className="logo-block" href="/" aria-label="Innovation Lab home">
+          <img className="logo-mark-desktop" src="/assets/logo-mark.svg" width={48.199} height={45} alt="" />
+          <img className="logo-mark-phone" src="/assets/logo-mark-phone.svg" width={34.275} height={32} alt="" />
+        </Link>
         <div className="header-center">
           <div className="site-name">Innovation Lab</div>
           <div className="header-rule header-rule-desktop" />

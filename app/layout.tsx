@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Gloock } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { SkipLink } from "@/components/SkipLink";
 import "./globals.css";
 
 const gloock = Gloock({
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <div className="page-shell">
+          <SkipLink />
           <Header />
           {children}
           <Footer />

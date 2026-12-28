@@ -93,3 +93,7 @@ These menu links use the requested hrefs. About reaches `/#who-we-are`. Services
 ## Submitted
 
 `/submitted` confirms the submission and shows the four How it works steps, with Share current and the rest in grey. The title takes focus on load. The page shows on a direct visit too.
+
+## Accessibility
+
+Every page starts with a Skip to content link that appears at the top left on focus and moves focus to `<main id="content" tabindex="-1">`. The header and menu logos link to `/` with the label `Innovation Lab home`.

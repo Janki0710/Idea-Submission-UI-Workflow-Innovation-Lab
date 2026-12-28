@@ -9,7 +9,7 @@ import { WhoWeAre } from "@/components/WhoWeAre";
 
 export default function HomePage() {
   return (
-    <main>
+    <main id="content" tabIndex={-1}>
       <Hero />
       <LabSites />
       <WhoWeAre />

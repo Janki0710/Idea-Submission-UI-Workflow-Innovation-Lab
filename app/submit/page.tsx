@@ -6,7 +6,7 @@ export default function SubmitPage() {
   const { eyebrow, title, body, nextLabel, progress } = content.submit;
 
   return (
-    <main className="submit-page">
+    <main id="content" className="submit-page" tabIndex={-1}>
       <div className="submit-intro">
         <div className="submit-rule">
           <p className="submit-eyebrow">{eyebrow}</p>

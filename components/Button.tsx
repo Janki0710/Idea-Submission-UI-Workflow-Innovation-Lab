@@ -29,7 +29,15 @@ export function Button({
   const content = (
     <>
       <span>{children}</span>
-      {showIcon ? <img src={iconSrc(variant, disabled)} width={20} height={20} alt="" /> : null}
+      {showIcon && variant === "inverse" && !disabled ? (
+        <>
+          <img className="button-icon-default" src="/assets/icon-arrow-right-magenta.svg" width={20} height={20} alt="" />
+          <img className="button-icon-hover" src="/assets/icon-arrow-right.svg" width={20} height={20} alt="" />
+        </>
+      ) : null}
+      {showIcon && (variant !== "inverse" || disabled) ? (
+        <img src={iconSrc(variant, disabled)} width={20} height={20} alt="" />
+      ) : null}
     </>
   );
 

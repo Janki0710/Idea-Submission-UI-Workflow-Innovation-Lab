@@ -131,7 +131,7 @@
         "places": ["Henrietta"]
       }
     ],
-    "mapAlt": "Map of the Rochester region showing Lab locations. Locations are approximate.",
+    "mapAlt": "Map of the Rochester region showing the Riedman Campus, Rochester General, Newark, Clifton Springs, Batavia and Henrietta",
     "lake": "Lake Ontario",
     "mapPlaces": [
       { "name": "Rochester General", "marker": "main", "x": 453.6, "y": 122.1, "labelX": 311.6, "labelY": 104.1 },
@@ -183,5 +183,11 @@
         "alt": "Two people walking a hospital corridor with a blue wayfinding line. AI generated image."
       }
     ]
+  },
+  "getStarted": {
+    "eyebrow": "Get started",
+    "title": "Have an Idea? Tell Us.",
+    "body": "Share a problem you see at work. We will help you test it.",
+    "button": "Submit an idea"
   }
 }

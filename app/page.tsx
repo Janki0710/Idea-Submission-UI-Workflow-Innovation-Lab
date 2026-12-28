@@ -1,3 +1,4 @@
+import { GetStarted } from "@/components/GetStarted";
 import { Hero } from "@/components/Hero";
 import { HowItWorks } from "@/components/HowItWorks";
 import { LabSites } from "@/components/LabSites";
@@ -16,6 +17,7 @@ export default function HomePage() {
       <HowItWorks />
       <WhereWeAre />
       <Projects />
+      <GetStarted />
     </main>
   );
 }

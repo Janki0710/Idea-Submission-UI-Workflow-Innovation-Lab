@@ -41,7 +41,11 @@ At 1024 there is no Figma frame. Four cards cannot fit, so the layout uses two c
 
 ## Projects
 
-`content.json` holds the eyebrow `PROJECTS`, the `See all projects` link, and the four project cards copied from Figma. Both links use `href="#"` because Figma gives no URL. Photo exports are listed in `EXPORT_LIST.md`. Get started is not built yet.
+`content.json` holds the eyebrow `PROJECTS`, the `See all projects` link, and the four project cards copied from Figma. Both links use `href="#"` because Figma gives no URL. Photo exports are listed in `EXPORT_LIST.md`.
+
+## Get started
+
+`content.json` holds the eyebrow `Get started`, the title `Have an Idea? Tell Us.`, the body, and the button label `Submit an idea`. The inverse button links to `/submit`.
 
 ## Page width
 

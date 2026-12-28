@@ -20,6 +20,7 @@
   --rrh-space-md: 12px;
   --rrh-space-lg: 16px;
   --rrh-space-xl: 24px;
+  --rrh-space-2xl: 32px;
   --rrh-ref-neutral-95: #f0f0f3;
   --footer-gradient-start: #b33259;
   --footer-gradient-mid-warm: #f4a775;
@@ -1475,10 +1476,24 @@ img {
   border: 1.5px solid var(--lab-on-primary);
 }
 
+.button-inverse .button-icon-hover {
+  display: none;
+}
+
 .button-inverse:hover,
 .button-inverse:focus-visible {
   background: transparent;
   color: var(--lab-on-primary);
+}
+
+.button-inverse:hover .button-icon-default,
+.button-inverse:focus-visible .button-icon-default {
+  display: none;
+}
+
+.button-inverse:hover .button-icon-hover,
+.button-inverse:focus-visible .button-icon-hover {
+  display: block;
 }
 
 .button:focus-visible {
@@ -2598,6 +2613,107 @@ img {
     flex: 0 0 300px;
     width: 300px;
     scroll-snap-align: start;
+  }
+}
+
+.get-started {
+  padding-top: 120px;
+  background: var(--lab-surface);
+}
+
+.get-started-band {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--rrh-space-xl);
+  width: 100%;
+  padding: 96px 48px;
+  background: var(--lab-primary);
+}
+
+.get-started-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--rrh-space-lg);
+  width: 640px;
+  max-width: 100%;
+  min-width: 0;
+  padding: var(--rrh-space-2xl) 0;
+  color: var(--lab-on-primary);
+}
+
+.get-started-eyebrow,
+.get-started-title,
+.get-started-body {
+  margin: 0;
+  width: 100%;
+}
+
+.get-started-eyebrow {
+  font-family: var(--font-gotham);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.02em;
+}
+
+.get-started-title {
+  font-family: var(--font-albra);
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 1.35;
+  letter-spacing: -0.005em;
+}
+
+.get-started-body {
+  font-family: var(--font-gotham);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.get-started .button-inverse:focus-visible {
+  outline-color: var(--lab-on-primary);
+}
+
+.get-started-phone-lines {
+  display: none;
+}
+
+@media (max-width: 834px) {
+  .get-started {
+    padding-top: 96px;
+  }
+
+  .get-started-band {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0;
+    padding: 80px 40px;
+  }
+
+  .get-started-header {
+    width: 100%;
+  }
+}
+
+@media (max-width: 599px) {
+  .get-started {
+    padding-top: 72px;
+  }
+
+  .get-started-band {
+    padding: 64px 20px;
+  }
+
+  .get-started-phone-lines {
+    display: inline;
+  }
+
+  .get-started-wide-lines {
+    display: none;
   }
 }
 

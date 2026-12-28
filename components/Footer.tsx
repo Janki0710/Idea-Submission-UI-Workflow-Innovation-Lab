@@ -165,7 +165,7 @@ export function Footer() {
           <div className="footer-section">
             <p className="footer-label">Contact</p>
             <div className="contact-info">
-              <p>innovationlab@example.org</p>
+              <a href="mailto:innovationlab@example.org">innovationlab@example.org</a>
               <p>(585) 555-0123</p>
               <p>123 Example Street, Rochester, NY</p>
             </div>

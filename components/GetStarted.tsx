@@ -7,10 +7,19 @@ function splitOnce(text: string, separator: string) {
   return [text.slice(0, index + separator.trimEnd().length), text.slice(index + separator.length)];
 }
 
+function PhoneBreak({ text, separator }: { text: string; separator: string }) {
+  const [lead, rest] = splitOnce(text, separator);
+  if (!rest) return lead;
+  return (
+    <>
+      <span className="get-started-lead">{`${lead} `}</span>
+      {rest}
+    </>
+  );
+}
+
 export function GetStarted() {
   const copy = content.getStarted;
-  const [titleLead, titleRest] = splitOnce(copy.title, "? ");
-  const [bodyLead, bodyRest] = splitOnce(copy.body, ". ");
 
   return (
     <section className="get-started" id="get-started" aria-labelledby="get-started-heading">
@@ -18,26 +27,10 @@ export function GetStarted() {
         <div className="get-started-header">
           <p className="get-started-eyebrow">{copy.eyebrow}</p>
           <h2 className="get-started-title" id="get-started-heading">
-            <span className="visually-hidden">{copy.title}</span>
-            <span className="get-started-phone-lines" aria-hidden="true">
-              {titleLead}
-              <br />
-              {titleRest}
-            </span>
-            <span className="get-started-wide-lines" aria-hidden="true">
-              {copy.title}
-            </span>
+            <PhoneBreak text={copy.title} separator="? " />
           </h2>
           <p className="get-started-body">
-            <span className="visually-hidden">{copy.body}</span>
-            <span className="get-started-phone-lines" aria-hidden="true">
-              {bodyLead}
-              <br />
-              {bodyRest}
-            </span>
-            <span className="get-started-wide-lines" aria-hidden="true">
-              {copy.body}
-            </span>
+            <PhoneBreak text={copy.body} separator=". " />
           </p>
         </div>
         <Button href="/submit" variant="inverse">

@@ -756,7 +756,8 @@ img {
 
 .explore-links a,
 .legal a,
-.contact-info p {
+.contact-info p,
+.contact-info a {
   margin: 0;
   border: 0;
   background: transparent;
@@ -2739,10 +2740,6 @@ img {
   outline-color: var(--lab-on-primary);
 }
 
-.get-started-phone-lines {
-  display: none;
-}
-
 @media (max-width: 834px) {
   .get-started {
     padding-top: 96px;
@@ -2770,12 +2767,8 @@ img {
     padding: 64px 20px;
   }
 
-  .get-started-phone-lines {
-    display: inline;
-  }
-
-  .get-started-wide-lines {
-    display: none;
+  .get-started-lead {
+    display: block;
   }
 }
 

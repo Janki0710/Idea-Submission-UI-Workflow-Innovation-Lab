@@ -212,6 +212,14 @@
     },
     "helpLabel": "What kind of help would be useful?",
     "helpTags": ["Research", "Prototype", "3D printing", "User testing", "Workshop", "Not sure yet"],
-    "button": "Submit idea"
+    "button": "Submit idea",
+    "errors": {
+      "name": "Please add your name before you submit.",
+      "department": "Please add your department or team before you submit.",
+      "email": "Please enter a valid work email, like name@example.org.",
+      "problem": "Please describe the problem before you submit.",
+      "bannerTitle": "Something is missing",
+      "bannerBody": "Check the highlighted fields to submit your idea."
+    }
   }
 }

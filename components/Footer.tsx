@@ -130,7 +130,8 @@ export function Footer() {
           <div className="newsletter">
             <p className="newsletter-label">Get Lab updates</p>
             <form className="newsletter-form" onSubmit={onSubscribe}>
-              <input className="email-field" type="email" name="email" placeholder="Your work email" aria-label="Your work email" />
+              <label className="visually-hidden" htmlFor="newsletter-email">Your work email</label>
+              <input className="email-field" id="newsletter-email" type="email" name="email" placeholder="Your work email" />
               <button className="pill-button" type="submit">
                 Subscribe
                 <img src="/assets/icon-arrow-right.svg" width={20} height={20} alt="" />

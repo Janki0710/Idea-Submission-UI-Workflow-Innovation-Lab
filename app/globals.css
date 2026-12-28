@@ -41,6 +41,8 @@
   --rrh-ref-neutral-40: #5d5e61;
   --md-sys-shape-corner-small: 8px;
   --status-danger: #ba1a1a;
+  --status-danger-light: #ffdad6;
+  --md-sys-shape-corner-medium: 12px;
   --lab-fade: var(--lab-surface);
   --lab-fade-strong: color-mix(in srgb, var(--lab-surface) 90%, transparent);
   --lab-fade-clear: color-mix(in srgb, var(--lab-surface) 0%, transparent);
@@ -2852,6 +2854,50 @@ img {
   border: 1.5px solid var(--lab-text);
   border-radius: 16px 140px 16px 16px;
   background: var(--lab-surface);
+}
+
+.status-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  padding: var(--rrh-space-lg);
+  border-radius: var(--md-sys-shape-corner-medium);
+  color: var(--lab-text);
+}
+
+.status-banner-danger {
+  background: var(--status-danger-light);
+}
+
+.status-banner img {
+  flex: 0 0 auto;
+}
+
+.status-banner-text {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.status-banner-title,
+.status-banner-body {
+  margin: 0;
+  font-family: var(--font-body);
+}
+
+.status-banner-title {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.status-banner-body {
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
 }
 
 .field {

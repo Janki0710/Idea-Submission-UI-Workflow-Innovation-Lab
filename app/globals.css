@@ -1058,6 +1058,28 @@ img {
     letter-spacing: 0;
   }
 
+  .footer-tile {
+    min-height: 110px;
+    height: auto;
+    padding: 12px;
+    gap: 0;
+    overflow: hidden;
+  }
+
+  .footer-tile.projects {
+    flex: 1 1 0;
+    padding: 12px;
+    gap: 0;
+  }
+
+  .footer-tile span {
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
   .footer-bottom,
   .footer-bottom p,
   .legal a {
@@ -1065,6 +1087,10 @@ img {
     font-weight: 400;
     font-size: 13px;
     line-height: 18px;
+  }
+
+  .footer-bottom {
+    padding-bottom: max(20px, env(safe-area-inset-bottom));
   }
 
   .footer-bottom p {

@@ -77,6 +77,44 @@ img {
 .announcement-track {
   display: flex;
   align-items: center;
+  width: max-content;
+}
+
+.announcement-group {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.announcement.is-marquee .announcement-track {
+  animation: announcement-marquee var(--announcement-duration) linear infinite;
+}
+
+.announcement:hover .announcement-track,
+.announcement:focus .announcement-track,
+.announcement:focus-within .announcement-track {
+  animation-play-state: paused;
+}
+
+.announcement:focus-visible {
+  outline: 2px solid var(--lab-on-primary);
+  outline-offset: -2px;
+}
+
+@keyframes announcement-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(calc(-1 * var(--announcement-shift)), 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .announcement.is-marquee .announcement-track {
+    animation: none;
+    transform: none;
+  }
 }
 
 .announcement-item {

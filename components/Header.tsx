@@ -2,9 +2,12 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { FormEvent, useEffect, useState } from "react";
+import { FormEvent, useEffect, useLayoutEffect, useRef, useState } from "react";
 
 const NAV_LINKS = ["Services", "Projects", "How it works", "About"];
+const ANNOUNCEMENT_COPY = "Ideas are always open";
+const MARQUEE_SPEED_PX = 55;
+const MIN_ANNOUNCEMENT_COPIES = 11;
 
 export function Header() {
   const pathname = usePathname();
@@ -12,6 +15,39 @@ export function Header() {
   const [query, setQuery] = useState("");
   const [caretOn, setCaretOn] = useState(true);
   const logoHref = pathname === "/" ? undefined : "/";
+  const announcementRef = useRef<HTMLDivElement>(null);
+  const announcementGroupRef = useRef<HTMLDivElement>(null);
+  const [announcementCopies, setAnnouncementCopies] = useState(MIN_ANNOUNCEMENT_COPIES);
+  const [marqueeReady, setMarqueeReady] = useState(false);
+
+  useLayoutEffect(() => {
+    const bar = announcementRef.current;
+    const group = announcementGroupRef.current;
+    if (!bar || !group) return;
+
+    const measure = () => {
+      const item = group.querySelector(".announcement-item");
+      if (!(item instanceof HTMLElement)) return;
+      const itemWidth = item.getBoundingClientRect().width;
+      if (itemWidth <= 0) return;
+      const needed = Math.max(
+        MIN_ANNOUNCEMENT_COPIES,
+        Math.ceil(bar.clientWidth / itemWidth) + 1,
+      );
+      setAnnouncementCopies((current) => (current === needed ? current : needed));
+      const shift = group.getBoundingClientRect().width;
+      bar.style.setProperty("--announcement-shift", `${shift}px`);
+      bar.style.setProperty("--announcement-duration", `${shift / MARQUEE_SPEED_PX}s`);
+      setMarqueeReady(true);
+    };
+
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(bar);
+    observer.observe(group);
+    void document.fonts?.ready.then(measure);
+    return () => observer.disconnect();
+  }, [announcementCopies]);
 
   useEffect(() => {
     if (!searchOpen) return;
@@ -39,15 +75,29 @@ export function Header() {
 
   return (
     <header className={pathname === "/" ? "site-header" : "site-header is-inner"}>
-      {/* Static announcement strip from the header. The looping marquee is out of scope for this turn. */}
-      <div className="announcement" aria-hidden="true">
-        <div className="announcement-track">
-          {Array.from({ length: 11 }, (_, index) => (
-            <div className="announcement-item" key={index}>
-              <img src="/assets/announcement-dot.svg" width={10} height={10} alt="" />
-              <p>Ideas are always open</p>
-            </div>
-          ))}
+      <div
+        className={marqueeReady ? "announcement is-marquee" : "announcement"}
+        ref={announcementRef}
+        tabIndex={0}
+        aria-label={ANNOUNCEMENT_COPY}
+      >
+        <div className="announcement-track" aria-hidden="true">
+          <div className="announcement-group" ref={announcementGroupRef}>
+            {Array.from({ length: announcementCopies }, (_, index) => (
+              <div className="announcement-item" key={index}>
+                <img src="/assets/announcement-dot.svg" width={10} height={10} alt="" />
+                <p>{ANNOUNCEMENT_COPY}</p>
+              </div>
+            ))}
+          </div>
+          <div className="announcement-group">
+            {Array.from({ length: announcementCopies }, (_, index) => (
+              <div className="announcement-item" key={index}>
+                <img src="/assets/announcement-dot.svg" width={10} height={10} alt="" />
+                <p>{ANNOUNCEMENT_COPY}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
       <div className="header-main">

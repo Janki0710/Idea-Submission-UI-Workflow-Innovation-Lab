@@ -15,6 +15,8 @@ Search is visual only. Clicking it opens a text field with an underline and a cl
 
 The phone Hero frame clips that body mid-word and crops `See what we offer` below the frame. The page shows the full sentence and the text link.
 
+On tablet, the body is set to 560px so Montserrat wraps on the same three lines as the Figma Gotham frame. Gotham is wider, so the Figma 754px measure wraps to two lines in Montserrat.
+
 ## Announcement message
 
 `content.json` is not in the repository. The announcement Message is the Figma string `You do not need a solution to share one.`, which matches the sentence the user quoted.

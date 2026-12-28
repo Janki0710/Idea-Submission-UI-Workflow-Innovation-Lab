@@ -1704,7 +1704,7 @@ img {
     gap: 40px;
     width: auto;
     max-width: none;
-    padding: 8px 40px 48px;
+    padding: 8px 40px 28px;
   }
 
   .home-hero-title {
@@ -1722,7 +1722,7 @@ img {
   }
 
   .home-hero-body {
-    width: 100%;
+    width: min(560px, 100%);
   }
 }
 
@@ -1761,6 +1761,10 @@ img {
 
   .hero-title-phone {
     display: inline;
+  }
+
+  .home-hero-body {
+    width: 100%;
   }
 
   .home-hero-ctas {

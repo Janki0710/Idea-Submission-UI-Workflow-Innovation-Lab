@@ -6,6 +6,15 @@ Search is visual only. Clicking it opens a text field with an underline and a cl
 
 `TODO(design)`: the open search field on the menu is not a separate Figma frame. Desktop search stays in the header. On tablet and phone, search sits at the top of the menu panel.
 
+## Hero copy
+
+`content.json` was missing. It now holds the Hero title and body copied from Figma:
+
+- Title: `Designing Better Care with the People Who Give It.`
+- Body: `Clinicians, designers, researchers and partners across Rochester Regional Health prototype and test new ideas together.`
+
+The phone Hero frame clips that body mid-word and crops `See what we offer` below the frame. The page shows the full sentence and the text link.
+
 ## Announcement message
 
 `content.json` is not in the repository. The announcement Message is the Figma string `You do not need a solution to share one.`, which matches the sentence the user quoted.

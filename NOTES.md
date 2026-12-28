@@ -33,7 +33,11 @@ At 1024 there is no Figma frame. Four cards cannot fit, so the layout uses two c
 
 ## How it works
 
-`content.json` holds the eyebrow `HOW IT WORKS` and the four steps copied from Figma. The reusable `Steps` component renders the number, title, and body. Where we are is not built yet.
+`content.json` holds the eyebrow `HOW IT WORKS` and the four steps copied from Figma. The reusable `Steps` component renders the number, title, and body.
+
+## Where we are
+
+`content.json` holds the Where we are copy, including the map alt text. The region map is `public/images/region-map.svg`. Place names, the legend, and `Locations are approximate.` are HTML. Markers use the Lab sites filled and ring styles.
 
 ## Page width
 

@@ -100,5 +100,53 @@
         "body": "We test with the people who will use it, then plan next steps together with your team."
       }
     ]
+  },
+  "whereWeAre": {
+    "eyebrow": "WHERE WE ARE",
+    "title": "Our Five Year Vision",
+    "body": "The Lab started at the Riedman Campus and runs its main lab at Rochester General Hospital. Next, it grows into three community hospitals and an innovation learning center in Henrietta.",
+    "groups": [
+      {
+        "marker": "started",
+        "label": "Where it started",
+        "places": ["Riedman Campus, Rochester"]
+      },
+      {
+        "marker": "main",
+        "label": "Main lab",
+        "places": ["Rochester General Hospital, Rochester"]
+      },
+      {
+        "marker": "upcoming",
+        "label": "Coming next",
+        "places": [
+          "Newark-Wayne Community Hospital, Newark",
+          "Clifton Springs Hospital & Clinic, Clifton Springs",
+          "United Memorial Medical Center, Batavia"
+        ]
+      },
+      {
+        "marker": "learning",
+        "label": "Coming soon: Innovation Learning Center",
+        "places": ["Henrietta"]
+      }
+    ],
+    "mapAlt": "Map of the Rochester region showing Lab locations. Locations are approximate.",
+    "lake": "Lake Ontario",
+    "mapPlaces": [
+      { "name": "Rochester General", "marker": "main", "x": 453.6, "y": 122.1, "labelX": 311.6, "labelY": 104.1 },
+      { "name": "Riedman Campus", "marker": "started", "x": 474, "y": 138.1, "labelX": 494, "labelY": 146.1 },
+      { "name": "Henrietta", "marker": "learning", "x": 435.7, "y": 227.9, "labelX": 455.7, "labelY": 223.9 },
+      { "name": "Newark", "marker": "upcoming", "x": 730.8, "y": 227.2, "labelX": 750.8, "labelY": 223.2 },
+      { "name": "Clifton Springs", "marker": "upcoming", "x": 711.4, "y": 305, "labelX": 731.4, "labelY": 301 },
+      { "name": "Batavia", "marker": "upcoming", "x": 120.8, "y": 269.8, "labelX": 140.8, "labelY": 265.8 }
+    ],
+    "legend": [
+      { "marker": "main", "label": "Main lab" },
+      { "marker": "started", "label": "Where it started" },
+      { "marker": "upcoming", "label": "Coming next" },
+      { "marker": "learning", "label": "Learning center" }
+    ],
+    "note": "Locations are approximate."
   }
 }

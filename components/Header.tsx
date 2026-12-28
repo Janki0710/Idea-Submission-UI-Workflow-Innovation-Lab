@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { FormEvent, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { FormEvent, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { MenuPanel } from "@/components/MenuPanel";
 
 const NAV_LINKS = ["Services", "Projects", "How it works", "About"];
 const ANNOUNCEMENT_COPY = "Ideas are always open";
@@ -19,6 +20,13 @@ export function Header() {
   const announcementGroupRef = useRef<HTMLDivElement>(null);
   const [announcementCopies, setAnnouncementCopies] = useState(MIN_ANNOUNCEMENT_COPIES);
   const [marqueeReady, setMarqueeReady] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+
+  const closeMenu = useCallback(() => {
+    setMenuOpen(false);
+    window.requestAnimationFrame(() => menuButtonRef.current?.focus({ preventScroll: true }));
+  }, []);
 
   useLayoutEffect(() => {
     const bar = announcementRef.current;
@@ -63,7 +71,7 @@ export function Header() {
 
   function onSearchSubmit(event: FormEvent) {
     event.preventDefault();
-    // TODO: Search results are not designed in Figma. Do not invent a results panel.
+    // TODO(design): Search is visual only. Enter does nothing and results are not designed.
   }
 
   const logo = (
@@ -162,12 +170,20 @@ export function Header() {
             </div>
           </div>
         </div>
-        {/* TODO: Menu button is in Figma, but no menu panel is designed. Do not invent one. */}
-        <button className="menu-button" type="button" aria-label="Menu">
+        <button
+          className="menu-button"
+          type="button"
+          aria-label="Menu"
+          aria-expanded={menuOpen}
+          aria-haspopup="dialog"
+          ref={menuButtonRef}
+          onClick={() => setMenuOpen(true)}
+        >
           <img className="menu-icon-desktop" src="/assets/icon-menu.svg" width={24} height={24} alt="" />
           <img className="menu-icon-phone" src="/assets/icon-menu-phone.svg" width={14.512} height={14.512} alt="" />
         </button>
       </div>
+      <MenuPanel open={menuOpen} onClose={closeMenu} />
     </header>
   );
 }

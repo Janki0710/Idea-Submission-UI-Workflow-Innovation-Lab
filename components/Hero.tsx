@@ -14,7 +14,9 @@ export function Hero() {
       <div className="home-hero-copy">
         <h1 className="home-hero-title" id="hero-title">
           <span className="hero-title-desktop" aria-hidden="true">
-            Designing Better Care with the People
+            Designing Better Care
+            <br />
+            with the People
             <br />
             Who Give It.
           </span>

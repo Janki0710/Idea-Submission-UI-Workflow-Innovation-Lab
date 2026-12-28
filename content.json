@@ -2,5 +2,15 @@
   "hero": {
     "title": "Designing Better Care with the People Who Give It.",
     "body": "Clinicians, designers, researchers and partners across Rochester Regional Health prototype and test new ideas together."
+  },
+  "labSites": {
+    "openNow": "Open now",
+    "comingNext": "Coming next",
+    "open": ["Riedman Campus", "Rochester General Hospital"],
+    "next": ["Newark", "Clifton Springs", "Batavia", "Henrietta"]
+  },
+  "whoWeAre": {
+    "eyebrow": "WHO WE ARE?",
+    "statement": "Empathy, intention and curiosity guide how we work.\nWe design alongside the people who give care, and test every idea with them."
   }
 }

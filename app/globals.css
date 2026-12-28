@@ -25,6 +25,7 @@
   --lab-fade: var(--lab-surface);
   --lab-fade-strong: color-mix(in srgb, var(--lab-surface) 90%, transparent);
   --lab-fade-clear: color-mix(in srgb, var(--lab-surface) 0%, transparent);
+  --lab-text-muted: color-mix(in srgb, var(--lab-text) 70%, transparent);
 }
 
 .visually-hidden {
@@ -82,6 +83,20 @@ img {
   width: 100%;
   background: var(--lab-surface);
   height: 178px;
+}
+
+.site-header.is-home {
+  height: auto;
+  background: transparent;
+  z-index: 5;
+}
+
+.site-header.is-home .header-main {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  right: 0;
+  background: transparent;
 }
 
 .announcement {
@@ -749,6 +764,10 @@ img {
     gap: 16px;
   }
 
+  .site-header.is-home .header-main {
+    top: 52px;
+  }
+
   .footer-headline {
     width: 234px;
     max-width: 100%;
@@ -891,6 +910,10 @@ img {
     height: 148px;
   }
 
+  .site-header.is-home {
+    height: auto;
+  }
+
   .site-header.is-inner {
     height: 178px;
   }
@@ -989,7 +1012,8 @@ img {
   }
 
   .footer-bottom p {
-    white-space: nowrap;
+    white-space: normal;
+    max-width: 100%;
   }
 }
 
@@ -1642,23 +1666,14 @@ img {
   gap: 32px;
 }
 
-@media (max-width: 1279px) and (min-width: 835px) {
-  .home-hero-photo img {
-    object-position: 92% center;
+@media (max-width: 1279px) and (min-width: 1024px) {
+  .home-hero-title {
+    width: min(720px, calc(100vw - 96px));
+    font-size: clamp(52px, 5vw, 64px);
   }
 
-  .home-hero-fade-left {
-    background: linear-gradient(
-      to right,
-      var(--lab-fade) 0%,
-      var(--lab-fade-strong) 46%,
-      var(--lab-fade-clear) 78%
-    );
-  }
-
-  .home-hero-title,
   .home-hero-body {
-    width: min(560px, 100%);
+    width: min(511px, 100%);
   }
 }
 
@@ -1770,6 +1785,165 @@ img {
   .home-hero-ctas {
     flex-wrap: wrap;
     gap: 16px 32px;
+  }
+}
+
+.lab-sites {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 24px 48px;
+  background: var(--lab-surface);
+  border-bottom: 1px solid var(--lab-text);
+}
+
+.lab-sites-group {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.lab-sites-spacer {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.lab-sites-label {
+  margin: 0;
+  color: var(--lab-text);
+  font-family: var(--font-gotham);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.lab-site {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--lab-text);
+  font-family: var(--font-gotham);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.lab-site.is-next {
+  color: var(--lab-text-muted);
+}
+
+.lab-site img {
+  flex: 0 0 auto;
+}
+
+.who-we-are {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 144px 48px 0;
+  background: var(--lab-surface);
+  color: var(--lab-text);
+  text-align: center;
+}
+
+.who-we-are-eyebrow {
+  margin: 0;
+  font-family: var(--font-gotham);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.02em;
+}
+
+.who-we-are-space {
+  display: none;
+}
+
+.who-we-are-statement {
+  margin: 0;
+  width: 1024px;
+  max-width: 100%;
+  font-family: var(--font-albra);
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 1.35;
+  letter-spacing: -0.005em;
+}
+
+@media (max-width: 1199px) and (min-width: 835px) {
+  .lab-sites {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 24px 40px;
+  }
+
+  .lab-sites-group {
+    flex-wrap: wrap;
+    gap: 8px 24px;
+  }
+
+  .lab-sites-spacer {
+    display: none;
+  }
+}
+
+@media (max-width: 834px) {
+  .lab-sites {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 24px 40px;
+  }
+
+  .lab-sites-group {
+    flex-wrap: wrap;
+    gap: 8px 24px;
+  }
+
+  .lab-sites-spacer {
+    display: none;
+  }
+
+  .who-we-are {
+    padding: 112px 40px 0;
+  }
+
+  .who-we-are-statement {
+    width: 100%;
+  }
+
+  .who-we-are-break {
+    display: none;
+  }
+
+  .who-we-are-space {
+    display: inline;
+  }
+}
+
+@media (max-width: 599px) {
+  .lab-sites {
+    padding: 24px 20px;
+  }
+
+  .lab-sites-group {
+    gap: 8px 16px;
+  }
+
+  .who-we-are {
+    padding: 80px 20px 0;
+  }
+
+  .who-we-are-statement {
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: 0;
   }
 }
 

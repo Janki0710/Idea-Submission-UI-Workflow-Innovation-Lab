@@ -90,7 +90,7 @@ export function Header() {
   );
 
   return (
-    <header className={pathname === "/" ? "site-header" : "site-header is-inner"}>
+    <header className={pathname === "/" ? "site-header is-home" : "site-header is-inner"}>
       <div
         className={marqueeReady ? "announcement is-marquee" : "announcement"}
         ref={announcementRef}

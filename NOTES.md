@@ -6,6 +6,23 @@ Search is visual only. Clicking it opens a text field with an underline and a cl
 
 `TODO(design)`: the open search field on the menu is not a separate Figma frame. Desktop search stays in the header. On tablet and phone, search sits at the top of the menu panel.
 
+## Announcement message
+
+`content.json` is not in the repository. The announcement Message is the Figma string `You do not need a solution to share one.`, which matches the sentence the user quoted.
+
+## Footer links
+
+These footer links use the requested destinations:
+
+- Submit an idea → `/submit`
+- Services → `/#what-we-offer`
+- Projects → `/#projects`
+- How it works → `/#how-it-works`
+- About → `/#who-we-are`
+- Explore our methodology → `/#how-it-works`
+
+Privacy, Accessibility, Terms, and the social icons have no URL in Figma or `content.json`, so they use `href="#"`.
+
 ## Menu hash targets
 
 These menu links use the requested hrefs. The page sections are not built yet, so the hash targets are missing:

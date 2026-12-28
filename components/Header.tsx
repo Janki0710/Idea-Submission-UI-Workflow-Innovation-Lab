@@ -5,8 +5,16 @@ import { usePathname } from "next/navigation";
 import { FormEvent, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { MenuPanel } from "@/components/MenuPanel";
 
-const NAV_LINKS = ["Services", "Projects", "How it works", "About"];
-const ANNOUNCEMENT_COPY = "Ideas are always open";
+const NAV_LINKS = [
+  { label: "Services", href: "/#what-we-offer" },
+  { label: "Projects", href: "/#projects" },
+  { label: "How it works", href: "/#how-it-works" },
+  { label: "About", href: "/#who-we-are" },
+];
+const ANNOUNCEMENT_TITLE = "Ideas are always open";
+// content.json is not in the repo. Figma's Message matches the quoted sentence.
+const ANNOUNCEMENT_MESSAGE = "You do not need a solution to share one.";
+const ANNOUNCEMENT_LABEL = `${ANNOUNCEMENT_TITLE} ${ANNOUNCEMENT_MESSAGE}`;
 const MARQUEE_SPEED_PX = 55;
 const MIN_ANNOUNCEMENT_COPIES = 11;
 
@@ -87,22 +95,28 @@ export function Header() {
         className={marqueeReady ? "announcement is-marquee" : "announcement"}
         ref={announcementRef}
         tabIndex={0}
-        aria-label={ANNOUNCEMENT_COPY}
+        aria-label={ANNOUNCEMENT_LABEL}
       >
         <div className="announcement-track" aria-hidden="true">
           <div className="announcement-group" ref={announcementGroupRef}>
             {Array.from({ length: announcementCopies }, (_, index) => (
               <div className="announcement-item" key={index}>
-                <img src="/assets/announcement-dot.svg" width={10} height={10} alt="" />
-                <p>{ANNOUNCEMENT_COPY}</p>
+                <span className="announcement-lead">
+                  <img src="/assets/announcement-dot.svg" width={10} height={10} alt="" />
+                  <p>{ANNOUNCEMENT_TITLE}</p>
+                </span>
+                <p className="announcement-message">{ANNOUNCEMENT_MESSAGE}</p>
               </div>
             ))}
           </div>
           <div className="announcement-group">
             {Array.from({ length: announcementCopies }, (_, index) => (
               <div className="announcement-item" key={index}>
-                <img src="/assets/announcement-dot.svg" width={10} height={10} alt="" />
-                <p>{ANNOUNCEMENT_COPY}</p>
+                <span className="announcement-lead">
+                  <img src="/assets/announcement-dot.svg" width={10} height={10} alt="" />
+                  <p>{ANNOUNCEMENT_TITLE}</p>
+                </span>
+                <p className="announcement-message">{ANNOUNCEMENT_MESSAGE}</p>
               </div>
             ))}
           </div>
@@ -156,11 +170,10 @@ export function Header() {
             )}
             <div className="nav-links">
               <div className="nav-text-links nav-links">
-                {NAV_LINKS.map((label) => (
-                  // TODO: No destination screen is designed for this header link.
-                  <button className="nav-link" type="button" key={label}>
-                    {label}
-                  </button>
+                {NAV_LINKS.map((item) => (
+                  <a className="nav-link" href={item.href} key={item.label}>
+                    {item.label}
+                  </a>
                 ))}
               </div>
               <Link className="pill-button" href="/submit">

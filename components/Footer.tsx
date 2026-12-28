@@ -11,6 +11,46 @@ const SOCIAL = [
   { name: "YouTube", src: "/assets/social-youtube.svg" },
 ];
 
+const TILES = [
+  {
+    className: "submit",
+    href: "/submit",
+    label: "Submit an idea",
+    iconLg: "/assets/icon-submit-idea.svg",
+    iconSm: "/assets/icon-submit-idea-sm.svg",
+    iconClass: "submit-icon",
+    lg: 68,
+    sm: 42,
+  },
+  {
+    className: "services",
+    href: "/#what-we-offer",
+    label: "Services",
+    iconLg: "/assets/icon-prototype.svg",
+    iconSm: "/assets/icon-prototype-sm.svg",
+    iconClass: "prototype-icon",
+    lg: 58,
+    sm: 36,
+  },
+  {
+    className: "projects",
+    href: "/#projects",
+    label: "Projects",
+    iconLg: "/assets/icon-research.svg",
+    iconSm: "/assets/icon-research-sm.svg",
+    iconClass: "research-icon",
+    lg: 60,
+    sm: 37,
+  },
+];
+
+const EXPLORE = [
+  { label: "About", href: "/#who-we-are" },
+  { label: "How it works", href: "/#how-it-works" },
+  { label: "Services", href: "/#what-we-offer" },
+  { label: "Projects", href: "/#projects" },
+];
+
 export function Footer() {
   const pathname = usePathname();
   const homeBreaks = pathname === "/";
@@ -74,18 +114,17 @@ export function Footer() {
           </div>
           <div className="methodology">
             <img className="dot" src="/assets/footer-dot.svg" width={10} height={10} alt="" />
-            {/* TODO: Explore our methodology has no designed destination. */}
-            <button className="methodology-link" type="button">
+            <a className="methodology-link" href="/#how-it-works">
               Explore our methodology
               <img src="/assets/icon-arrow-up-right.svg" width={18} height={18} alt="" />
-            </button>
+            </a>
           </div>
           <div className="social-row">
             {SOCIAL.map((item) => (
-              // TODO: Social profile URLs are not in Figma.
-              <button className="social-icon" type="button" key={item.name} aria-label={item.name}>
+              // TODO: Social profile URLs are not in Figma or content.json.
+              <a className="social-icon" href="#" key={item.name} aria-label={item.name}>
                 <img src={item.src} width={24} height={24} alt="" />
-              </button>
+              </a>
             ))}
           </div>
           <div className="newsletter">
@@ -103,32 +142,23 @@ export function Footer() {
           <div className="footer-section">
             <p className="footer-label">Start here</p>
             <div className="tile-row">
-              {/* TODO: Footer tiles have no prototype destination in Figma. */}
-              <button className="footer-tile submit" type="button">
-                <img className="tile-icon tile-icon-lg submit-icon" src="/assets/icon-submit-idea.svg" width={68} height={68} alt="" />
-                <img className="tile-icon tile-icon-sm submit-icon" src="/assets/icon-submit-idea-sm.svg" width={42} height={42} alt="" />
-                <span>Submit an idea</span>
-              </button>
-              <button className="footer-tile services" type="button">
-                <img className="tile-icon tile-icon-lg prototype-icon" src="/assets/icon-prototype.svg" width={58} height={58} alt="" />
-                <img className="tile-icon tile-icon-sm prototype-icon" src="/assets/icon-prototype-sm.svg" width={36} height={36} alt="" />
-                <span>Services</span>
-              </button>
-              <button className="footer-tile projects" type="button">
-                <img className="tile-icon tile-icon-lg research-icon" src="/assets/icon-research.svg" width={60} height={60} alt="" />
-                <img className="tile-icon tile-icon-sm research-icon" src="/assets/icon-research-sm.svg" width={37} height={37} alt="" />
-                <span>Projects</span>
-              </button>
+              {TILES.map((tile) => (
+                <a className={`footer-tile ${tile.className}`} href={tile.href} key={tile.label}>
+                  <img className={`tile-icon tile-icon-lg ${tile.iconClass}`} src={tile.iconLg} width={tile.lg} height={tile.lg} alt="" />
+                  <img className={`tile-icon tile-icon-sm ${tile.iconClass}`} src={tile.iconSm} width={tile.sm} height={tile.sm} alt="" />
+                  <span>{tile.label}</span>
+                </a>
+              ))}
             </div>
           </div>
           <div className="footer-section">
             <p className="footer-label">Explore</p>
             <div className="explore-links">
-              {/* TODO: Explore links have no designed destination screens. */}
-              <button type="button">About</button>
-              <button type="button">How it works</button>
-              <button type="button">Services</button>
-              <button type="button">Projects</button>
+              {EXPLORE.map((item) => (
+                <a href={item.href} key={item.label}>
+                  {item.label}
+                </a>
+              ))}
             </div>
           </div>
           <div className="footer-section">
@@ -144,10 +174,10 @@ export function Footer() {
       <div className="footer-bottom">
         <p>© 2026 Concept by Janki Akbari. Not an official RRH website.</p>
         <div className="legal">
-          {/* TODO: Privacy, Accessibility, and Terms pages are not in Figma. */}
-          <button type="button">Privacy</button>
-          <button type="button">Accessibility</button>
-          <button type="button">Terms</button>
+          {/* TODO: Privacy, Accessibility, and Terms have no URL in Figma or content.json. */}
+          <a href="#">Privacy</a>
+          <a href="#">Accessibility</a>
+          <a href="#">Terms</a>
         </div>
       </div>
     </footer>

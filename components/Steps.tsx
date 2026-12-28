@@ -10,7 +10,7 @@ export type ProgressStep = {
 };
 
 type StepsProps =
-  | { variant?: "default"; steps: Step[] }
+  | { variant?: "default"; steps: Step[]; current?: number; headingLevel?: "h2" | "h3" }
   | { variant: "progress"; steps: ProgressStep[]; labelledBy?: string };
 
 export function Steps(props: StepsProps) {
@@ -32,12 +32,18 @@ export function Steps(props: StepsProps) {
     );
   }
 
+  const { current, headingLevel: Heading = "h3" } = props;
+
   return (
     <ol className="steps">
-      {props.steps.map((step) => (
-        <li className="step" key={step.number}>
+      {props.steps.map((step, index) => (
+        <li
+          className={current !== undefined && index > current ? "step is-upcoming" : "step"}
+          key={step.number}
+          aria-current={index === current ? "step" : undefined}
+        >
           <p className="step-number">{step.number}</p>
-          <h3 className="step-title">{step.title}</h3>
+          <Heading className="step-title">{step.title}</Heading>
           <p className="step-body">{step.body}</p>
         </li>
       ))}

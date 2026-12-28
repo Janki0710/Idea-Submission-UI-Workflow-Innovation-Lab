@@ -214,12 +214,18 @@
     "helpTags": ["Research", "Prototype", "3D printing", "User testing", "Workshop", "Not sure yet"],
     "button": "Submit idea",
     "errors": {
-      "name": "Please add your name before you submit.",
-      "department": "Please add your department or team before you submit.",
+      "name": "Please add your name.",
+      "department": "Please add your department or team.",
       "email": "Please enter a valid work email, like name@example.org.",
-      "problem": "Please describe the problem before you submit.",
+      "problem": "Please describe the problem in a few sentences.",
       "bannerTitle": "Something is missing",
-      "bannerBody": "Check the highlighted fields to submit your idea."
+      "bannerBody": "Add the missing details below, then submit again."
     }
+  },
+  "submitted": {
+    "title": "Thank You. We Have Your Idea.",
+    "body": "Someone from the Lab team will reach out by email. Here is what happens next.",
+    "button": "Submit an idea",
+    "backHome": "Back to home"
   }
 }

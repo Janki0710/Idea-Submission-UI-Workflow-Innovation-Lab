@@ -89,3 +89,7 @@ These menu links use the requested hrefs. About reaches `/#who-we-are`. Services
 ## Submit an idea
 
 `/submit` validates in the browser only. Nothing is sent or stored. A valid submission clears the form and opens `/submitted`. Copy and error messages come from `content.json`.
+
+## Submitted
+
+`/submitted` confirms the submission and shows the four How it works steps, with Share current and the rest dimmed. The title takes focus on load. The page shows on a direct visit too.

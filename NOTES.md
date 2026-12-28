@@ -92,4 +92,4 @@ These menu links use the requested hrefs. About reaches `/#who-we-are`. Services
 
 ## Submitted
 
-`/submitted` confirms the submission and shows the four How it works steps, with Share current and the rest dimmed. The title takes focus on load. The page shows on a direct visit too.
+`/submitted` confirms the submission and shows the four How it works steps, with Share current and the rest in grey. The title takes focus on load. The page shows on a direct visit too.
